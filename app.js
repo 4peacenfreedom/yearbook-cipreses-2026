@@ -197,7 +197,10 @@ function frame(now) {
 }
 
 function bindOrbit() {
-  orbit.addEventListener('pointerenter', (e) => { if (e.pointerType === 'mouse') hovering = true; });
+  // Pausa solo con el mouse sobre una foto (la capa de la galería cubre toda la pantalla).
+  orbit.addEventListener('pointerover', (e) => {
+    if (e.pointerType === 'mouse') hovering = !!e.target.closest('.card');
+  });
   orbit.addEventListener('pointerleave', () => { hovering = false; });
 
   orbit.addEventListener('pointerdown', (e) => {
@@ -271,6 +274,18 @@ function bindOrbit() {
     velocity = Math.max(-500, Math.min(500, velocity + d * 0.35));
   }, { passive: false });
 
+  // La galería se detiene mientras el mouse (o el foco del teclado) está sobre el nombre "En foco",
+  // así el clic abre exactamente a la persona que se está leyendo.
+  let overName = false;
+  const holdName = (on) => {
+    overName = on;
+    if (on) velocity = 0;
+    hovering = on;
+  };
+  focusName.addEventListener('pointerenter', () => holdName(true));
+  focusName.addEventListener('pointerleave', () => holdName(false));
+  focusName.addEventListener('focus', () => holdName(true));
+  focusName.addEventListener('blur', () => { if (overName) holdName(false); });
   focusName.addEventListener('click', () => { if (focusIdx >= 0) open(focusIdx); });
 }
 
