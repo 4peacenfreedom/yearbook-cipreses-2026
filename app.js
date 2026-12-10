@@ -438,8 +438,14 @@ async function init() {
   requestAnimationFrame(frame);
 
   // Enlace directo: /#valeria-mora abre la presentación de esa persona.
-  const fromHash = students.findIndex((s) => s.id === decodeURIComponent(location.hash.slice(1)));
-  if (fromHash !== -1) open(fromHash, { fullscreen: false });
+  const openFromHash = () => {
+    const i = students.findIndex((s) => s.id === decodeURIComponent(location.hash.slice(1)));
+    if (i === -1) return;
+    if (show.hidden) open(i, { fullscreen: false });
+    else if (i !== current) go(i - current);
+  };
+  openFromHash();
+  addEventListener('hashchange', openFromHash);
 
   document.fonts?.ready.then(() => { if (!show.hidden) fitName(); });
 }
