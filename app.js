@@ -14,11 +14,15 @@ let students = [];
 
 /* ---------- Imágenes ---------- */
 
-// Si la URL es de Cloudinary, se piden versiones optimizadas y recortadas a la cara.
-function cld(url, width) {
+// Si la URL es de Cloudinary, se piden versiones optimizadas.
+// 'thumb' recorta a la cara (miniaturas de la galería); 'full' respeta la imagen completa.
+function cld(url, width, mode = 'full') {
   if (!url) return '';
+  url = url.trim();
   if (!/res\.cloudinary\.com\/.+\/upload\//.test(url)) return url;
-  const t = `f_auto,q_auto,c_fill,g_face,ar_4:5,w_${width}`;
+  const t = mode === 'thumb'
+    ? `f_auto,q_auto,c_fill,g_face,ar_4:5,w_${width}`
+    : `f_auto,q_auto,c_limit,w_${width}`;
   return url.replace('/upload/', `/upload/${t}/`);
 }
 
@@ -37,18 +41,18 @@ function placeholder(name, kind) {
   return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
 }
 
-function photo(student, kind, width) {
+function photo(student, kind, width, mode) {
   const url = kind === 'kid' ? student.foto_nino : student.foto_graduacion;
-  return cld(url, width) || placeholder(student.nombre, kind);
+  return cld(url, width, mode) || placeholder(student.nombre, kind);
 }
 
-function setImg(img, student, kind, width) {
+function setImg(img, student, kind, width, mode) {
   img.onerror = () => { img.onerror = null; img.src = placeholder(student.nombre, kind); };
-  img.src = photo(student, kind, width);
+  img.src = photo(student, kind, width, mode);
 }
 
 function preload(student) {
-  const urls = [photo(student, 'grad', 1200), photo(student, 'kid', 900)];
+  const urls = [photo(student, 'grad', 1400), photo(student, 'kid', 1400)];
   return Promise.all(urls.map((src) => {
     const im = new Image();
     im.src = src;
@@ -113,7 +117,7 @@ function buildSlots() {
     img.alt = '';
     img.draggable = false;
     img.decoding = 'async';
-    setImg(img, s, 'grad', 360);
+    setImg(img, s, 'grad', 360, 'thumb');
     el.append(img);
     el._vis = true;
     orbit.append(el);
@@ -304,10 +308,13 @@ function fitName() {
 
 function fill(i) {
   const s = students[i];
-  setImg(gradImg, s, 'grad', 1200);
-  setImg(kidImg, s, 'kid', 900);
+  setImg(gradImg, s, 'grad', 1400);
+  setImg(kidImg, s, 'kid', 1400);
+  kidImg.addEventListener('load', () => {
+    if (kidImg.naturalWidth) kidImg.parentElement.style.setProperty('--kid-ratio', `${kidImg.naturalWidth} / ${kidImg.naturalHeight}`);
+  }, { once: true });
   gradImg.alt = `${s.nombre} con toga y birrete`;
-  kidImg.alt = `${s.nombre} de niño`;
+  kidImg.alt = `Collage de fotos de ${s.nombre}, de la infancia a la graduación`;
   slideName.textContent = s.nombre;
   slideSub.textContent = subtitle(s);
   counter.textContent = `${String(i + 1).padStart(2, '0')} / ${String(students.length).padStart(2, '0')}`;

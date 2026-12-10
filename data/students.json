@@ -2,19 +2,230 @@
   "colegio": "Colegio Cipreses",
   "generacion": "2026",
   "estudiantes": [
-    { "id": "valeria-mora", "nombre": "Valeria Mora Solís", "genero": "f", "foto_graduacion": "", "foto_nino": "" },
-    { "id": "sebastian-arias", "nombre": "Sebastián Arias Quesada", "genero": "m", "foto_graduacion": "", "foto_nino": "" },
-    { "id": "camila-jimenez", "nombre": "Camila Jiménez Rojas", "genero": "f", "foto_graduacion": "", "foto_nino": "" },
-    { "id": "diego-vargas", "nombre": "Diego Vargas Castro", "genero": "m", "foto_graduacion": "", "foto_nino": "" },
-    { "id": "mariana-chaves", "nombre": "Mariana Chaves Ulate", "genero": "f", "foto_graduacion": "", "foto_nino": "" },
-    { "id": "andres-salazar", "nombre": "Andrés Salazar Brenes", "genero": "m", "foto_graduacion": "", "foto_nino": "" },
-    { "id": "sofia-alvarado", "nombre": "Sofía Alvarado Méndez", "genero": "f", "foto_graduacion": "", "foto_nino": "" },
-    { "id": "mateo-herrera", "nombre": "Mateo Herrera Cordero", "genero": "m", "foto_graduacion": "", "foto_nino": "" },
-    { "id": "isabella-campos", "nombre": "Isabella Campos Araya", "genero": "f", "foto_graduacion": "", "foto_nino": "" },
-    { "id": "gabriel-montero", "nombre": "Gabriel Montero Villalobos", "genero": "m", "foto_graduacion": "", "foto_nino": "" },
-    { "id": "luciana-soto", "nombre": "Luciana Soto Fallas", "genero": "f", "foto_graduacion": "", "foto_nino": "" },
-    { "id": "nicolas-picado", "nombre": "Nicolás Picado Zúñiga", "genero": "m", "foto_graduacion": "", "foto_nino": "" },
-    { "id": "maria-jose-esquivel", "nombre": "María José Esquivel Rodríguez", "genero": "f", "foto_graduacion": "", "foto_nino": "" },
-    { "id": "emiliano-guzman", "nombre": "Emiliano Guzmán Porras", "genero": "m", "foto_graduacion": "", "foto_nino": "" }
+    {
+      "id": "ariani-acosta-diaz",
+      "nombre": "Ariani Antonieta Acosta Diaz",
+      "apellido1": "Acosta",
+      "apellido2": "Diaz",
+      "genero": "f",
+      "foto_graduacion": "https://res.cloudinary.com/dkpfptjvm/image/upload/v1796885483/Ariani-a_sldonl.jpg",
+      "foto_nino": "https://res.cloudinary.com/dkpfptjvm/image/upload/v1796885501/Ariani-c_scatox.jpg"
+    },
+    {
+      "id": "alexa-barquero-zepeda",
+      "nombre": "Alexa Valentina Barquero Zepeda",
+      "apellido1": "Barquero",
+      "apellido2": "Zepeda",
+      "genero": "f",
+      "foto_graduacion": "https://res.cloudinary.com/dkpfptjvm/image/upload/v1796885568/Alexa-a_q6llth.jpg",
+      "foto_nino": "https://res.cloudinary.com/dkpfptjvm/image/upload/v1796885569/Alexa-c_mfgxeu.jpg"
+    },
+    {
+      "id": "samantha-chavarria-arrieta",
+      "nombre": "Samantha Chavarría Arrieta",
+      "apellido1": "Chavarría",
+      "apellido2": "Arrieta",
+      "genero": "f",
+      "foto_graduacion": "https://res.cloudinary.com/dkpfptjvm/image/upload/v1796885652/Samanta-a_f8oogi.jpg",
+      "foto_nino": "https://res.cloudinary.com/dkpfptjvm/image/upload/v1796885653/Samanta-c_u5oiop.jpg"
+    },
+    {
+      "id": "alejandro-chavarria-mora",
+      "nombre": "Alejandro Chavarria Mora",
+      "apellido1": "Chavarria",
+      "apellido2": "Mora",
+      "genero": "m",
+      "foto_graduacion": "https://res.cloudinary.com/dkpfptjvm/image/upload/v1796885737/Alejandro-a_bwr8o7.jpg",
+      "foto_nino": "https://res.cloudinary.com/dkpfptjvm/image/upload/v1796885738/Alejandro-c_equmry.jpg"
+    },
+    {
+      "id": "johel-coto-trejos",
+      "nombre": "Johel Andrés Coto Trejos",
+      "apellido1": "Coto",
+      "apellido2": "Trejos",
+      "genero": "m",
+      "foto_graduacion": "https://res.cloudinary.com/dkpfptjvm/image/upload/v1796891550/Johel1_ozplmg.jpg",
+      "foto_nino": "https://res.cloudinary.com/dkpfptjvm/image/upload/v1796891536/johel2_wvuwkx.jpg"
+    },
+    {
+      "id": "elias-fernandez-valverde",
+      "nombre": "Elías Samuel Fernández Valverde",
+      "apellido1": "Fernández",
+      "apellido2": "Valverde",
+      "genero": "m",
+      "foto_graduacion": "https://res.cloudinary.com/dkpfptjvm/image/upload/v1796885810/Elias-a_xjtvvu.jpg",
+      "foto_nino": "https://res.cloudinary.com/dkpfptjvm/image/upload/v1796885812/Elias-c_pnyzpi.jpg"
+    },
+    {
+      "id": "emma-flores-madrigal",
+      "nombre": "Emma Flores Madrigal",
+      "apellido1": "Flores",
+      "apellido2": "Madrigal",
+      "genero": "f",
+      "foto_graduacion": "https://res.cloudinary.com/dkpfptjvm/image/upload/v1796885998/Emma-a_cbinqh.jpg",
+      "foto_nino": "https://res.cloudinary.com/dkpfptjvm/image/upload/v1796886000/Emma-c_kyl8bb.jpg"
+    },
+    {
+      "id": "luciana-fonseca-viquez",
+      "nombre": "Luciana Fonseca Víquez",
+      "apellido1": "Fonseca",
+      "apellido2": "Víquez",
+      "genero": "f",
+      "foto_graduacion": "https://res.cloudinary.com/dkpfptjvm/image/upload/v1796886364/luci-fonseca-a_cgmm62.jpg",
+      "foto_nino": "https://res.cloudinary.com/dkpfptjvm/image/upload/v1796886366/luci-fonseca-c_cyfvwh.jpg"
+    },
+    {
+      "id": "nazareth-hidalgo-orozco",
+      "nombre": "Nazareth Hidalgo Orozco",
+      "apellido1": "Hidalgo",
+      "apellido2": "Orozco",
+      "genero": "f",
+      "foto_graduacion": "https://res.cloudinary.com/dkpfptjvm/image/upload/v1796885160/Nazareth-1_dmwwbb.jpg",
+      "foto_nino": "https://res.cloudinary.com/dkpfptjvm/image/upload/v1796885162/Nazareth-2_aykqoa.png"
+    },
+    {
+      "id": "luciana-jara-fernandez",
+      "nombre": "Luciana Jara Fernández",
+      "apellido1": "Jara",
+      "apellido2": "Fernández",
+      "genero": "f",
+      "foto_graduacion": "https://res.cloudinary.com/dkpfptjvm/image/upload/v1796891799/luciana-jara1_bixddf.jpg",
+      "foto_nino": "https://res.cloudinary.com/dkpfptjvm/image/upload/v1796891802/luciana-jara2_yvjcxv.png"
+    },
+    {
+      "id": "priscila-mora-monge",
+      "nombre": "Priscila Mora Monge",
+      "apellido1": "Mora",
+      "apellido2": "Monge",
+      "genero": "f",
+      "foto_graduacion": "https://res.cloudinary.com/dkpfptjvm/image/upload/v1796886295/priscilla1_y9ysk7.jpg",
+      "foto_nino": "https://res.cloudinary.com/dkpfptjvm/image/upload/v1796886296/priscilla2_xwpktn.png"
+    },
+    {
+      "id": "ian-morgan-venegas",
+      "nombre": "Ian Elijah Morgan Venegas",
+      "apellido1": "Morgan",
+      "apellido2": "Venegas",
+      "genero": "m",
+      "foto_graduacion": "https://res.cloudinary.com/dkpfptjvm/image/upload/v1796886579/Morgan1_gewcjb.jpg",
+      "foto_nino": "https://res.cloudinary.com/dkpfptjvm/image/upload/v1796886581/Morgan2_rxtpkz.png"
+    },
+    {
+      "id": "ashly-quesada-chaves",
+      "nombre": "Ashly Nicole Quesada Chaves",
+      "apellido1": "Quesada",
+      "apellido2": "Chaves",
+      "genero": "f",
+      "foto_graduacion": "https://res.cloudinary.com/dkpfptjvm/image/upload/v1796891998/ashley1_ojgt1p.jpg",
+      "foto_nino": "https://res.cloudinary.com/dkpfptjvm/image/upload/v1796892001/ashley2_qoit8k.png"
+    },
+    {
+      "id": "ignacio-recio-gonzalez",
+      "nombre": "Ignacio Recio González",
+      "apellido1": "Recio",
+      "apellido2": "González",
+      "genero": "m",
+      "foto_graduacion": "https://res.cloudinary.com/dkpfptjvm/image/upload/v1796886827/Ignacio_qdddr7.jpg",
+      "foto_nino": "https://res.cloudinary.com/dkpfptjvm/image/upload/v1796886824/ignacio2_obp23f.png"
+    },
+    {
+      "id": "ester-reyes-fernandez",
+      "nombre": "Ester Paola Reyes Fernández",
+      "apellido1": "Reyes",
+      "apellido2": "Fernández",
+      "genero": "f",
+      "foto_graduacion": "https://res.cloudinary.com/dkpfptjvm/image/upload/v1796887550/Esther1_xh1o1b.jpg",
+      "foto_nino": "https://res.cloudinary.com/dkpfptjvm/image/upload/v1796887551/Esther2_quqqzq.png"
+    },
+    {
+      "id": "jimena-rivera-carmona",
+      "nombre": "Jimena Sofía Rivera Carmona",
+      "apellido1": "Rivera",
+      "apellido2": "Carmona",
+      "genero": "f",
+      "foto_graduacion": "https://res.cloudinary.com/dkpfptjvm/image/upload/v1796887708/jimena1_fwdpvo.jpg",
+      "foto_nino": "https://res.cloudinary.com/dkpfptjvm/image/upload/v1796887710/jimena2_ffhldz.png"
+    },
+    {
+      "id": "aaron-rodriguez-ramirez",
+      "nombre": "Aaron Rodríguez Ramírez",
+      "apellido1": "Rodríguez",
+      "apellido2": "Ramírez",
+      "genero": "m",
+      "foto_graduacion": "https://res.cloudinary.com/dkpfptjvm/image/upload/v1796887888/aron1_lat3b0.jpg",
+      "foto_nino": "https://res.cloudinary.com/dkpfptjvm/image/upload/v1796887891/aron2_dxojhh.png"
+    },
+    {
+      "id": "felipe-roman-fonseca",
+      "nombre": "Felipe Josué Román Fonseca",
+      "apellido1": "Román",
+      "apellido2": "Fonseca",
+      "genero": "m",
+      "foto_graduacion": "https://res.cloudinary.com/dkpfptjvm/image/upload/v1796888102/felipe1_sw6p9v.jpg",
+      "foto_nino": "https://res.cloudinary.com/dkpfptjvm/image/upload/v1796888103/felipe2_dumkss.png"
+    },
+    {
+      "id": "mia-romero-alvarado",
+      "nombre": "Mía Jahz Romero Alvarado",
+      "apellido1": "Romero",
+      "apellido2": "Alvarado",
+      "genero": "f",
+      "foto_graduacion": "https://res.cloudinary.com/dkpfptjvm/image/upload/v1796889900/mia1_vsuy6k.jpg",
+      "foto_nino": "https://res.cloudinary.com/dkpfptjvm/image/upload/v1796889902/mia2_uaxhko.png"
+    },
+    {
+      "id": "brithanny-sancho-orocu",
+      "nombre": "Brithanny Sancho Orocú",
+      "apellido1": "Sancho",
+      "apellido2": "Orocú",
+      "genero": "f",
+      "foto_graduacion": "https://res.cloudinary.com/dkpfptjvm/image/upload/v1796888849/britany1_fclole.jpg",
+      "foto_nino": "https://res.cloudinary.com/dkpfptjvm/image/upload/v1796888851/britany2_gh8chy.png"
+    },
+    {
+      "id": "lorenzo-serrano-sanchez",
+      "nombre": "Lorenzo Serrano Sánchez",
+      "apellido1": "Serrano",
+      "apellido2": "Sánchez",
+      "genero": "m",
+      "foto_graduacion": "https://res.cloudinary.com/dkpfptjvm/image/upload/v1796889379/lorenzo1_miogbh.jpg",
+      "foto_nino": "https://res.cloudinary.com/dkpfptjvm/image/upload/v1796889381/lorenzo2_nylefs.png"
+    },
+    {
+      "id": "ian-solano-flores",
+      "nombre": "Ian Manrique Solano Flores",
+      "apellido1": "Solano",
+      "apellido2": "Flores",
+      "genero": "m",
+      "foto_graduacion": "https://res.cloudinary.com/dkpfptjvm/image/upload/v1796889121/ian1_sxhwew.jpg",
+      "foto_nino": "https://res.cloudinary.com/dkpfptjvm/image/upload/v1796889123/ian2_lebhdo.png"
+    },
+    {
+      "id": "thiago-soto-brenes",
+      "nombre": "Thiago Benjamín Soto Brenes",
+      "apellido1": "Soto",
+      "apellido2": "Brenes",
+      "genero": "m",
+      "foto_graduacion": "https://res.cloudinary.com/dkpfptjvm/image/upload/v1796890131/Thiago1_xccj7i.jpg",
+      "foto_nino": "https://res.cloudinary.com/dkpfptjvm/image/upload/v1796890134/Thiago2_ysuup5.png"
+    },
+    {
+      "id": "mariano-vindas-vargas",
+      "nombre": "Mariano Vindas Vargas",
+      "apellido1": "Vindas",
+      "apellido2": "Vargas",
+      "genero": "m",
+      "foto_graduacion": "https://res.cloudinary.com/dkpfptjvm/image/upload/v1796890305/mariano1_dl4hak.jpg",
+      "foto_nino": "https://res.cloudinary.com/dkpfptjvm/image/upload/v1796890307/mariano2_dsk2ho.png"
+    },
+    {
+      "id": "mariangel-zuniga-best",
+      "nombre": "Mariángel Zúñiga Best",
+      "apellido1": "Zúñiga",
+      "apellido2": "Best",
+      "genero": "f",
+      "foto_graduacion": "https://res.cloudinary.com/dkpfptjvm/image/upload/v1796890538/mariangel1_ved4es.jpg",
+      "foto_nino": "https://res.cloudinary.com/dkpfptjvm/image/upload/v1796890541/mariangel2_djbuc0.png"
+    }
   ]
 }
