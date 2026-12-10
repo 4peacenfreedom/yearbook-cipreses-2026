@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Generación 2026 · Colegio Cipreses</title>
+  <meta name="description" content="Anuario en línea de la Generación 2026 del Colegio Cipreses.">
+  <meta name="theme-color" content="#0d1a14">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://res.cloudinary.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="landing">
+    <section class="orbit" id="orbit" aria-label="Galería de graduados">
+      <div class="orbit__ring" id="ring" aria-hidden="true"></div>
+      <div class="orbit__ring orbit__ring--inner" id="ringInner" aria-hidden="true"></div>
+    </section>
+
+    <section class="intro">
+      <img class="intro__logo" src="assets/logo-cipreses.svg" alt="Colegio Cipreses">
+      <h1 class="intro__title">Generación <span id="year">2026</span></h1>
+      <p class="intro__lead">Nuestro anuario en línea. Toque cualquier foto para ver a cada graduado hoy, con su birrete, y cuando era niño.</p>
+      <div class="intro__focus" aria-live="polite">
+        <span class="intro__focus-label">En foco</span>
+        <button class="intro__focus-name" id="focusName" type="button"></button>
+      </div>
+      <p class="intro__count" id="count"></p>
+    </section>
+  </main>
+
+  <div class="slideshow" id="slideshow" hidden role="dialog" aria-modal="true" aria-labelledby="slideName">
+    <article class="stage" id="stage">
+      <figure class="photo photo--grad">
+        <img id="gradImg" alt="">
+      </figure>
+      <figure class="photo photo--kid">
+        <img id="kidImg" alt="">
+        <figcaption>Así empezó todo</figcaption>
+      </figure>
+      <footer class="slide-footer">
+        <div class="slide-footer__text">
+          <h2 class="slide-name" id="slideName"></h2>
+          <p class="slide-sub" id="slideSub"></p>
+        </div>
+        <img class="slide-logo" src="assets/logo-cipreses.svg" alt="Colegio Cipreses">
+      </footer>
+    </article>
+
+    <p class="ctrl ctrl--counter" id="counter"></p>
+    <button class="ctrl ctrl--close" id="closeBtn" type="button" aria-label="Cerrar presentación">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <button class="ctrl ctrl--prev" id="prevBtn" type="button" aria-label="Graduado anterior">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+    </button>
+    <button class="ctrl ctrl--next" id="nextBtn" type="button" aria-label="Siguiente graduado">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+    </button>
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
