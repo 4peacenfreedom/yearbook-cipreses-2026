@@ -33,4 +33,6 @@ Edite `data/students.json`. Cada persona:
 
 ## Logo
 
-El escudo oficial está en `assets/logo-escuela-cipreses.jpg` (versión web, 520 px) y el original en `assets/logo-cipreses.jpg`.
+- `assets/escudo-cipreses-oscuro.svg`: versión para fondo oscuro (textos crema, contorno y ramas dorados, bandera con sus colores originales). Es la que usa el sitio.
+- `assets/escudo-cipreses.svg`: escudo a todo color (favicon).
+- `assets/logoVectorizado.svg` y `assets/logo-cipreses.jpg`: originales.

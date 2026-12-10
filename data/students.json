@@ -4,9 +4,9 @@
   "estudiantes": [
     {
       "id": "ariani-acosta-diaz",
-      "nombre": "Ariani Antonieta Acosta Diaz",
+      "nombre": "Ariani Antonieta Acosta Díaz",
       "apellido1": "Acosta",
-      "apellido2": "Diaz",
+      "apellido2": "Díaz",
       "genero": "f",
       "foto_graduacion": "https://res.cloudinary.com/dkpfptjvm/image/upload/v1796885483/Ariani-a_sldonl.jpg",
       "foto_nino": "https://res.cloudinary.com/dkpfptjvm/image/upload/v1796885501/Ariani-c_scatox.jpg"
@@ -31,8 +31,8 @@
     },
     {
       "id": "alejandro-chavarria-mora",
-      "nombre": "Alejandro Chavarria Mora",
-      "apellido1": "Chavarria",
+      "nombre": "Alejandro Chavarría Mora",
+      "apellido1": "Chavarría",
       "apellido2": "Mora",
       "genero": "m",
       "foto_graduacion": "https://res.cloudinary.com/dkpfptjvm/image/upload/v1796885737/Alejandro-a_bwr8o7.jpg",

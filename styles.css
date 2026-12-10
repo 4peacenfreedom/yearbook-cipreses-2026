@@ -97,13 +97,7 @@ button { font: inherit; color: inherit; }
 }
 .intro button { pointer-events: auto; }
 
-.logo-badge { /* el escudo tiene fondo blanco: lo presentamos como sello */
-  display: block;
-  background: #fff;
-  border-radius: 18%;
-  box-shadow: 0 0 0 1px rgba(210, 173, 98, 0.5), 0 14px 30px -10px rgba(0, 0, 0, 0.6);
-}
-.intro__logo { width: clamp(84px, 12vh, 120px); height: auto; margin-bottom: 4vh; }
+.intro__logo { width: clamp(110px, 17vh, 170px); height: auto; display: block; margin: 0 0 3vh -0.6rem; }
 
 
 .intro__title {
@@ -271,7 +265,7 @@ button { font: inherit; color: inherit; }
   text-transform: uppercase;
   color: var(--gold);
 }
-.slide-logo { height: 17cqh; width: auto; flex: none; }
+.slide-logo { height: 22cqh; width: auto; flex: none; margin: -4cqh -1cqw -2cqh 0; }
 
 .stage.is-leaving .photo,
 .stage.is-leaving .slide-footer { opacity: 0; transform: translateY(1.5cqh); }
@@ -291,7 +285,7 @@ button { font: inherit; color: inherit; }
   .slide-footer { flex-direction: column; align-items: flex-start; align-self: end; padding-top: 6cqh; }
   .slide-name { font-size: var(--name-size, 16cqw); white-space: normal; }
   .slide-sub { font-size: 3cqw; }
-  .slide-logo { height: 10cqh; align-self: flex-end; }
+  .slide-logo { height: 14cqh; align-self: flex-end; margin: 0; }
   .stage::before { font-size: 30cqh; top: auto; bottom: 18cqh; }
 }
 
