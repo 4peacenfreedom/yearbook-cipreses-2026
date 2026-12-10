@@ -1,4 +1,4 @@
-# Anuario Generación 2026 · Colegio Cipreses
+# Anuario Generación 2026 · Escuela de Cipreses
 
 Sitio estático (HTML + CSS + JS, sin build).
 
@@ -33,4 +33,4 @@ Edite `data/students.json`. Cada persona:
 
 ## Logo
 
-Reemplace `assets/logo-cipreses.svg` por el logo oficial (mismo nombre de archivo, o cambie las dos rutas en `index.html`).
+El escudo oficial está en `assets/logo-escuela-cipreses.jpg` (versión web, 520 px) y el original en `assets/logo-cipreses.jpg`.

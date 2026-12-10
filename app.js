@@ -1,4 +1,4 @@
-/* Anuario Generación 2026 · Colegio Cipreses
+/* Anuario Generación 2026 · Escuela de Cipreses
  * Galería en espiral (semicírculo izquierdo) + presentación 16:9 a pantalla completa.
  * Los datos vienen de data/students.json.
  */
